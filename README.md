@@ -1,4 +1,4 @@
-# AI News Aggregator
+# Open News
 
 An automated news aggregation system that scrapes, processes, and curates AI-related content from multiple sources, then delivers personalized email digests using AI-powered summarization.
 
